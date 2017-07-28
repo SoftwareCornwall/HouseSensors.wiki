@@ -13,3 +13,7 @@
 > [[WaterController class|source-docs#the-watercontroller-class]]
 >
 > [[Utility namespace|source-docs#the-utility-namespace]]
+> >
+> > [[SensorType enum|source-docs#sensortype-enum]]
+> >
+> > [[StringStyle enum|source-docs#stringstyle-enum]]
