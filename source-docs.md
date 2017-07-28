@@ -32,6 +32,8 @@ The IMUReading struct is used by the IMUController class to return information r
  * float temperature
  * float humidity
 
+---
+
 ## The IMUController Class
 The IMUController class uses the [RTIMULib](https://github.com/RPi-Distro/RTIMULib/) library to interact with a sensor and return the humidity and temperature recorded by it.
 
